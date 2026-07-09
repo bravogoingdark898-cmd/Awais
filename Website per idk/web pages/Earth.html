@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Explore the Earth Primal realm, home of the Stoneblood Covenant. A land of ancient stone and living earth representing endurance and resilience." />
+        <title>The Stoneblood Covenant — Chronicles of the Eight Realms</title>
+        <link rel="stylesheet" href="/theme.css">
+        <style>
+            :root {
+                --primary-color: #2ecc71;
+                --primary-hover: #82e0aa;
+                --primary-glow: rgba(46, 204, 113, 0.4);
+                --primary-dim: rgba(46, 204, 113, 0.15);
+                --bg-gradient: linear-gradient(145deg, #07120a 0%, #0c1e12 50%, #050c08 100%);
+                --nav-bg: linear-gradient(135deg, #07120a 0%, #102617 48%, #050c08 100%);
+                --nav-border: rgba(46, 204, 113, 0.25);
+                --hero-bg: linear-gradient(145deg, rgba(12, 30, 18, 0.97), rgba(5, 12, 8, 0.97));
+                --hero-border: rgba(46, 204, 113, 0.3);
+                --accent-glow: rgba(46, 204, 113, 0.18);
+                --text-primary: #eefbee;
+                --text-muted: #a8cca8;
+                --card-glow-1: rgba(46, 204, 113, 0.45);
+                --card-glow-2: rgba(46, 204, 113, 0.2);
+                --overlay-bg: linear-gradient(to top, rgba(7, 18, 10, 0.97) 0%, rgba(7, 18, 10, 0.65) 70%, transparent 100%);
+                --link-color: #82e0aa;
+                --section-divider: rgba(46, 204, 113, 0.2);
+                --lore-card-bg: rgba(46, 204, 113, 0.04);
+                --spell-accent: #2ecc71;
+                --stone-texture: repeating-linear-gradient(
+                    0deg,
+                    rgba(0,0,0,0.05) 0px, rgba(0,0,0,0) 2px,
+                    rgba(255,255,255,0.008) 3px, rgba(0,0,0,0) 4px
+                );
+            }
+            .ember {
+                position: absolute; bottom: -10px; border-radius: 50%;
+                background: radial-gradient(circle, #82e0aa 0%, rgba(46,204,113,0.4) 60%, transparent 100%);
+                animation: emberFloat var(--dur) ease-in infinite var(--delay);
+                opacity: 0; box-shadow: 0 0 6px rgba(46,204,113,0.7);
+            }
+            .ember-container {
+                position: fixed; bottom: 0; left: 0;
+                width: 100%; height: 100%;
+                pointer-events: none; z-index: 0; overflow: hidden;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="ember-container" aria-hidden="true" id="ember-container"></div>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <nav role="navigation">
+            <ul>
+                <li class="dropdown">
+                    <a href="/index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/index.html#shadow-of-greywood">The Shadow of the Greywood</a></li>
+                        <li><a href="/index.html#realm-divided">A Realm Divided</a></li>
+                        <li><a href="/index.html#adaptive-corruption">Adaptive Corruption</a></li>
+                        <li><a href="/index.html#eight-realms">The Eight Realms</a></li>
+                        <li><a href="/index.html#guardians">Guardians of the Eight Realms</a></li>
+                        <li><a href="/index.html#team">Team Behind This Project</a></li>
+                    </ul>
+                </li>
+                <li><a href="Earth.html" class="active">The Stoneblood Covenant</a></li>
+                <li><a href="Time.html">The Continuum Ascendancy</a></li>
+                <li><a href="Star.html">The Astryx Constellum</a></li>
+                <li><a href="Ocean.html">Tidemarch Sovereignty</a></li>
+                <li><a href="Moon.html">Veil of the Crescent Oath</a></li>
+                <li><a href="Sky.html">Tempest Aerie</a></li>
+                <li><a href="Sun.html">Solar Ascendancy</a></li>
+                <li><a href="Dark.html">Shadowed Abyss</a></li>
+            </ul>
+        </nav>
+        <main id="main-content" class="page-shell">
+            <header class="hero-card">
+                <p class="eyebrow">Chronicles of the Eight Realms</p>
+                <h1>⛏ The Stoneblood Covenant ⛏</h1>
+                <p class="theme-badge">Theme: Endurance</p>
+                <p class="lead">The ancient kingdom of stone and forged steel. Within the depths of Thaldrum, the Stoneblood Covenant stands as an eternal monument to resilience, where every stone remembers ten thousand ages of unbroken determination.</p>
+            </header>
+
+            <div class="banner-container">
+                <img class="banner-img" src="/cropped_primals/primal_1.png" alt="Stoneblood Covenant Banner" />
+            </div>
+
+            <h2>Overview</h2>
+            <p>The Earth Primal stands as a symbol of resilience and stability. Its people endure hardship without surrendering their identity, shaping a kingdom defined by strength, ritual, and deep-rooted tradition.</p>
+            <p>Its guardians serve as living monuments to perseverance, preserving the realm through storms, isolation, and generations of hardship.</p>
+
+            <h2>Identity &amp; Culture</h2>
+            <div class="faction-block">
+                <p>Stoneblood warriors, miners, and master smiths form the cultural backbone of the realm. Their way of life is governed by duty, honor, and communal unity, with every craft designed to outlast the ages.</p>
+            </div>
+            <blockquote class="quote-card">
+                <p>"The mountain does not move; it remembers."</p>
+            </blockquote>
+
+            <hr class="section-divider" />
+
+            <h2>Leadership &amp; Lore</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Ruler &amp; Sovereignty</p>
+                    <h2>Thalindrax</h2>
+                    <p class="subtitle">King of Thaldrum</p>
+                    <p>Commands the deep subterranean halls of Thaldrum and guides the covenant through times of severe elemental tribulation.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Thornmul</h2>
+                    <p class="subtitle">Nexus Guardian</p>
+                    <p>Thornmul is a Nexus Guardian — an ancient pillar of stone and root bound to the Axis of Worlds. It anchors converging ley-lines, mends fractures in the earth, and ensnares spreading corruption with slow, immovable force. Stoic and patient, Thornmul holds the ground for the Stoneblood Covenant.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Defenders</p>
+                    <h2>Earthblood Elves</h2>
+                    <p class="subtitle">Mountain Guardians</p>
+                    <p>Ancient protectors whose deep magic and solid resolve are as unbreakable as the stone foundations of the realm.</p>
+                </div>
+            </section>
+
+            <hr class="section-divider" />
+
+            <h2>Primal Magic &amp; Spells</h2>
+            <ul class="spell-list">
+                <li>
+                    <strong>Stoneflesh Aura</strong>
+                    Hardens the skin into slate armor, temporarily increasing defense while reducing incoming physical and elemental impact.
+                </li>
+                <li>
+                    <strong>Seismic Fracture</strong>
+                    Slams the ground to create a deep volcanic fissure, slowing down and damaging incoming waves of corrupted hostiles.
+                </li>
+                <li>
+                    <strong>Tectonic Aegis</strong>
+                    Summons massive earthen pillars from the ground to form a temporary shield wall, absorbing incoming projectile damage.
+                </li>
+            </ul>
+        </main>
+
+        <footer role="contentinfo" class="page-footer">
+            Zhaerydrax Vaelithryn &nbsp;·&nbsp; Chronicles of the Eight Realms
+        </footer>
+        <script>
+            (function() {
+                const container = document.getElementById('ember-container');
+                if (!container) return;
+                for (let i = 0; i < 14; i++) {
+                    const e = document.createElement('div');
+                    e.className = 'ember';
+                    e.style.cssText = `left:${Math.random()*100}%;--dur:${(6+Math.random()*8).toFixed(1)}s;--delay:${(Math.random()*10).toFixed(1)}s;width:${(2+Math.random()*3).toFixed(1)}px;height:${(2+Math.random()*3).toFixed(1)}px;`;
+                    container.appendChild(e);
+                }
+            })();
+        </script>
+    </body>
+</html>

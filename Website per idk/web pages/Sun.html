@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Explore the Sun Primal realm, home of the Solar Ascendancy. A land of radiant light, sunfire magic, and dawnfire warriors representing conviction and leadership." />
+        <title>Solar Ascendancy — Chronicles of the Eight Realms</title>
+        <link rel="stylesheet" href="/theme.css">
+        <style>
+            :root {
+                --primary-color: #e67e22;
+                --primary-hover: #f5b041;
+                --primary-glow: rgba(230, 126, 34, 0.4);
+                --primary-dim: rgba(230, 126, 34, 0.15);
+                --bg-gradient: linear-gradient(145deg, #140b05 0%, #281708 50%, #0c0603 100%);
+                --nav-bg: linear-gradient(135deg, #140b05 0%, #371e0e 48%, #0c0603 100%);
+                --nav-border: rgba(230, 126, 34, 0.25);
+                --hero-bg: linear-gradient(145deg, rgba(40, 23, 8, 0.97), rgba(12, 6, 3, 0.97));
+                --hero-border: rgba(230, 126, 34, 0.3);
+                --accent-glow: rgba(230, 126, 34, 0.18);
+                --text-primary: #fdf5e6;
+                --text-muted: #d4b08a;
+                --card-glow-1: rgba(230, 126, 34, 0.45);
+                --card-glow-2: rgba(230, 126, 34, 0.2);
+                --overlay-bg: linear-gradient(to top, rgba(20, 11, 5, 0.97) 0%, rgba(20, 11, 5, 0.65) 70%, transparent 100%);
+                --link-color: #f5b041;
+                --section-divider: rgba(230, 126, 34, 0.2);
+                --lore-card-bg: rgba(230, 126, 34, 0.04);
+                --spell-accent: #e67e22;
+                --stone-texture: repeating-linear-gradient(
+                    0deg,
+                    rgba(0,0,0,0.04) 0px, rgba(0,0,0,0) 2px,
+                    rgba(255,255,255,0.01) 3px, rgba(0,0,0,0) 4px
+                );
+            }
+            .ember {
+                position: absolute; bottom: -10px; border-radius: 50%;
+                background: radial-gradient(circle, #f5b041 0%, rgba(230,126,34,0.5) 60%, transparent 100%);
+                animation: emberFloat var(--dur) ease-in infinite var(--delay);
+                opacity: 0; box-shadow: 0 0 8px rgba(230,126,34,0.9);
+            }
+            .ember-container {
+                position: fixed; bottom: 0; left: 0;
+                width: 100%; height: 100%;
+                pointer-events: none; z-index: 0; overflow: hidden;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="ember-container" aria-hidden="true" id="ember-container"></div>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <nav role="navigation">
+            <ul>
+                <li class="dropdown">
+                    <a href="/index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/index.html#shadow-of-greywood">The Shadow of the Greywood</a></li>
+                        <li><a href="/index.html#realm-divided">A Realm Divided</a></li>
+                        <li><a href="/index.html#adaptive-corruption">Adaptive Corruption</a></li>
+                        <li><a href="/index.html#eight-realms">The Eight Realms</a></li>
+                        <li><a href="/index.html#guardians">Guardians of the Eight Realms</a></li>
+                        <li><a href="/index.html#team">Team Behind This Project</a></li>
+                    </ul>
+                </li>
+                <li><a href="Earth.html">The Stoneblood Covenant</a></li>
+                <li><a href="Time.html">The Continuum Ascendancy</a></li>
+                <li><a href="Star.html">The Astryx Constellum</a></li>
+                <li><a href="Ocean.html">Tidemarch Sovereignty</a></li>
+                <li><a href="Moon.html">Veil of the Crescent Oath</a></li>
+                <li><a href="Sky.html">Tempest Aerie</a></li>
+                <li><a href="Sun.html" class="active">Solar Ascendancy</a></li>
+                <li><a href="Dark.html">Shadowed Abyss</a></li>
+            </ul>
+        </nav>
+        <main id="main-content" class="page-shell">
+            <header class="hero-card">
+                <p class="eyebrow">Chronicles of the Eight Realms</p>
+                <h1>☀ Solar Ascendancy ☀</h1>
+                <p class="theme-badge">Theme: Conviction</p>
+                <p class="lead">A realm ablaze with eternal sunfire and divine radiance. The Solar Ascendancy shines as a beacon of unwavering conviction, where courage is forged in the sacred flames of dawnfire and leadership is written in golden light.</p>
+            </header>
+
+            <div class="banner-container">
+                <img class="banner-img" src="/cropped_primals/primal_7.png" alt="Solar Ascendancy Banner" />
+            </div>
+
+            <h2>Overview</h2>
+            <p>The Sun Primal represents purpose, inspiration, leadership, and belief. Unlike the quieter endurance of Earth, its truth is spoken aloud and carried forward with conviction, warmth, and clarity.</p>
+            <p>It is a realm where courage is not only felt but shown, and where light becomes a form of moral authority.</p>
+
+            <h2>Identity &amp; Culture</h2>
+            <div class="faction-block">
+                <p>Sun warriors, mages, and guardians loyal to Solarius defend the Dawnfire Dominion with radiant discipline. Their culture prizes courage, leadership, and the illumination of truth in the face of shadow.</p>
+            </div>
+            <blockquote class="quote-card">
+                <p>"Belief that requires a witness."</p>
+            </blockquote>
+
+            <hr class="section-divider" />
+
+            <h2>Leadership &amp; Lore</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Sovereign</p>
+                    <h2>Solarius</h2>
+                    <p class="subtitle">King of the Dawnfire Dominion</p>
+                    <p>Leads the realm with divine radiance and serves as a symbol of unyielding hope.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Solcaris</h2>
+                    <p class="subtitle">Dawnkeeper</p>
+                    <p>Solcaris is a Dawnkeeper — forged from first-light embers into a guardian of flame. It channels dawnfire to purge corruption, heal broken ground, and rally defenders. Radiant and resolute, Solcaris lifts the Solar Ascendancy each dawn.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Defenders</p>
+                    <h2>Sunfire Elves</h2>
+                    <p class="subtitle">Wardens of the Dawn</p>
+                    <p>Forge light into blade and shield, standing firm against the encroaching dark.</p>
+                </div>
+            </section>
+
+            <hr class="section-divider" />
+
+            <h2>Primal Magic &amp; Spells</h2>
+            <ul class="spell-list">
+                <li><strong>Solar Flare</strong> – Explodes into a brilliant burst that burns and blinds nearby foes.</li>
+                <li><strong>Radiant Ward</strong> – Shields allies with a barrier of focused light.</li>
+                <li><strong>Dawnstrike</strong> – Calls a bright lance of solar energy that pierces through corruption.</li>
+            </ul>
+        </main>
+
+        <footer role="contentinfo" class="page-footer">
+            Zhaerydrax Vaelithryn &nbsp;·&nbsp; Chronicles of the Eight Realms
+        </footer>
+        <script>
+            (function() {
+                const container = document.getElementById('ember-container');
+                if (!container) return;
+                for (let i = 0; i < 20; i++) {
+                    const e = document.createElement('div');
+                    e.className = 'ember';
+                    e.style.cssText = `left:${Math.random()*100}%;--dur:${(5+Math.random()*7).toFixed(1)}s;--delay:${(Math.random()*8).toFixed(1)}s;width:${(2+Math.random()*4).toFixed(1)}px;height:${(2+Math.random()*4).toFixed(1)}px;`;
+                    container.appendChild(e);
+                }
+            })();
+        </script>
+    </body>
+</html>

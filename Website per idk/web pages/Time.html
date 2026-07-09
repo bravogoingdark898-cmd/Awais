@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Explore the Time Primal realm, home of the Continuum Ascendancy. A land of ancient history, temporal magic, and Timeweaver Elves representing presence and truth." />
+        <title>The Continuum Ascendancy — Chronicles of the Eight Realms</title>
+        <link rel="stylesheet" href="/theme.css">
+        <style>
+            :root {
+                --primary-color: #d5dbdb;
+                --primary-hover: #ffffff;
+                --primary-glow: rgba(213, 219, 219, 0.4);
+                --primary-dim: rgba(213, 219, 219, 0.15);
+                --bg-gradient: linear-gradient(145deg, #0e0e12 0%, #1c1c24 50%, #0b0b0e 100%);
+                --nav-bg: linear-gradient(135deg, #0e0e12 0%, #242430 48%, #0b0b0e 100%);
+                --nav-border: rgba(213, 219, 219, 0.25);
+                --hero-bg: linear-gradient(145deg, rgba(28, 28, 36, 0.97), rgba(11, 11, 14, 0.97));
+                --hero-border: rgba(213, 219, 219, 0.3);
+                --accent-glow: rgba(213, 219, 219, 0.18);
+                --text-primary: #ffffff;
+                --text-muted: #b8bcc8;
+                --card-glow-1: rgba(213, 219, 219, 0.45);
+                --card-glow-2: rgba(213, 219, 219, 0.2);
+                --overlay-bg: linear-gradient(to top, rgba(14, 14, 18, 0.97) 0%, rgba(14, 14, 18, 0.65) 70%, transparent 100%);
+                --link-color: #ffffff;
+                --section-divider: rgba(213, 219, 219, 0.2);
+                --lore-card-bg: rgba(213, 219, 219, 0.04);
+                --spell-accent: #d5dbdb;
+                --stone-texture: repeating-linear-gradient(
+                    0deg,
+                    rgba(0,0,0,0.04) 0px, rgba(0,0,0,0) 2px,
+                    rgba(255,255,255,0.012) 3px, rgba(0,0,0,0) 4px
+                );
+            }
+            .ember {
+                position: absolute; bottom: -10px; border-radius: 50%;
+                background: radial-gradient(circle, #ffffff 0%, rgba(213,219,219,0.4) 60%, transparent 100%);
+                animation: emberFloat var(--dur) ease-in infinite var(--delay);
+                opacity: 0; box-shadow: 0 0 6px rgba(213,219,219,0.7);
+            }
+            .ember-container {
+                position: fixed; bottom: 0; left: 0;
+                width: 100%; height: 100%;
+                pointer-events: none; z-index: 0; overflow: hidden;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="ember-container" aria-hidden="true" id="ember-container"></div>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <nav role="navigation">
+            <ul>
+                <li class="dropdown">
+                    <a href="/index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/index.html#shadow-of-greywood">The Shadow of the Greywood</a></li>
+                        <li><a href="/index.html#realm-divided">A Realm Divided</a></li>
+                        <li><a href="/index.html#adaptive-corruption">Adaptive Corruption</a></li>
+                        <li><a href="/index.html#eight-realms">The Eight Realms</a></li>
+                        <li><a href="/index.html#guardians">Guardians of the Eight Realms</a></li>
+                        <li><a href="/index.html#team">Team Behind This Project</a></li>
+                    </ul>
+                </li>
+                <li><a href="Earth.html">The Stoneblood Covenant</a></li>
+                <li><a href="Time.html" class="active">The Continuum Ascendancy</a></li>
+                <li><a href="Star.html">The Astryx Constellum</a></li>
+                <li><a href="Ocean.html">Tidemarch Sovereignty</a></li>
+                <li><a href="Moon.html">Veil of the Crescent Oath</a></li>
+                <li><a href="Sky.html">Tempest Aerie</a></li>
+                <li><a href="Sun.html">Solar Ascendancy</a></li>
+                <li><a href="Dark.html">Shadowed Abyss</a></li>
+            </ul>
+        </nav>
+        <main id="main-content" class="page-shell">
+            <header class="hero-card">
+                <p class="eyebrow">Chronicles of the Eight Realms</p>
+                <h1>⏳ The Continuum Ascendancy ⏳</h1>
+                <p class="theme-badge">Theme: Presence</p>
+                <p class="lead">The sacred kingdom where time itself is sacred and history is written in imperishable stone. The Continuum Ascendancy stands as guardian of all moments past, present, and yet to unfold—a realm where every age echoes eternal.</p>
+            </header>
+
+            <div class="banner-container">
+                <img class="banner-img" src="/cropped_primals/primal_2.png" alt="Continuum Ascendancy Banner" />
+            </div>
+
+            <h2>Overview</h2>
+            <p>The Time Primal governs memory, consequence, and the understanding that history cannot be rewritten. Its guardians serve as stewards of the timeline, protecting the realm from paradox and distortion.</p>
+            <p>Those who walk this realm learn that truth is not always comforting, but it is always essential.</p>
+
+            <h2>Identity &amp; Culture</h2>
+            <div class="faction-block">
+                <p>Timeweaver Elves dedicate their lives to mastering the flow of fate and preserving the continuity of the Eight Realms. Their culture values reflection, discipline, and careful action over impulsive change.</p>
+            </div>
+            <blockquote class="quote-card">
+                <p>"Facing what happened without rewriting it."</p>
+            </blockquote>
+
+            <hr class="section-divider" />
+
+            <h2>Leadership &amp; Lore</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Ruler &amp; Sovereignty</p>
+                    <h2>Chronovain</h2>
+                    <p class="subtitle">Keeper of Temporal Balance</p>
+                    <p>Guides the flow of time and safeguards history.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Aeonwyrm</h2>
+                    <p class="subtitle">Chronal Nexus</p>
+                    <p>Aeonwyrm is a Chronal Nexus Guardian — an hourglass-serpent of sand and steel. It stabilizes local timelines, repairs temporal rifts, and snuffs paradox before it blooms. Ancient and watchful, Aeonwyrm keeps the Continuum Ascendancy's flow intact.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Defenders</p>
+                    <h2>Timeweaver Elves</h2>
+                    <p class="subtitle">Wardens of the Timeline</p>
+                    <p>Protect the realm from chronal disturbances and paradoxes.</p>
+                </div>
+            </section>
+
+            <hr class="section-divider" />
+
+            <h2>Primal Magic &amp; Spells</h2>
+            <ul class="spell-list">
+                <li><strong>Chrono Surge</strong> – Accelerates time around allies, increasing speed.</li>
+                <li><strong>Echoes of Ages</strong> – Reveals hidden truths from the past.</li>
+                <li><strong>Temporal Shield</strong> – Grants temporary immunity to temporal effects.</li>
+            </ul>
+        </main>
+
+        <footer role="contentinfo" class="page-footer">
+            Zhaerydrax Vaelithryn &nbsp;·&nbsp; Chronicles of the Eight Realms
+        </footer>
+        <script>
+            (function() {
+                const container = document.getElementById('ember-container');
+                if (!container) return;
+                for (let i = 0; i < 14; i++) {
+                    const e = document.createElement('div');
+                    e.className = 'ember';
+                    e.style.cssText = `left:${Math.random()*100}%;--dur:${(8+Math.random()*10).toFixed(1)}s;--delay:${(Math.random()*12).toFixed(1)}s;width:${(1+Math.random()*3).toFixed(1)}px;height:${(1+Math.random()*3).toFixed(1)}px;`;
+                    container.appendChild(e);
+                }
+            })();
+        </script>
+    </body>
+</html>

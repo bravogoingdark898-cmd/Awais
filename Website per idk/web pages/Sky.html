@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Explore the Sky Primal realm, home of the Tempest Aerie. A land of soaring heights, skywing magic, and storm guardians representing freedom and courage." />
+        <title>Tempest Aerie — Chronicles of the Eight Realms</title>
+        <link rel="stylesheet" href="/theme.css">
+        <style>
+            :root {
+                --primary-color: #5dade2;
+                --primary-hover: #aed6f1;
+                --primary-glow: rgba(93, 173, 226, 0.4);
+                --primary-dim: rgba(93, 173, 226, 0.15);
+                --bg-gradient: linear-gradient(145deg, #060e18 0%, #0e2030 50%, #040810 100%);
+                --nav-bg: linear-gradient(135deg, #060e18 0%, #153046 48%, #040810 100%);
+                --nav-border: rgba(93, 173, 226, 0.25);
+                --hero-bg: linear-gradient(145deg, rgba(14, 32, 48, 0.97), rgba(4, 8, 16, 0.97));
+                --hero-border: rgba(93, 173, 226, 0.3);
+                --accent-glow: rgba(93, 173, 226, 0.18);
+                --text-primary: #ebf5fb;
+                --text-muted: #9ec8e0;
+                --card-glow-1: rgba(93, 173, 226, 0.45);
+                --card-glow-2: rgba(93, 173, 226, 0.2);
+                --overlay-bg: linear-gradient(to top, rgba(6, 14, 24, 0.97) 0%, rgba(6, 14, 24, 0.65) 70%, transparent 100%);
+                --link-color: #aed6f1;
+                --section-divider: rgba(93, 173, 226, 0.2);
+                --lore-card-bg: rgba(93, 173, 226, 0.04);
+                --spell-accent: #5dade2;
+                --stone-texture: repeating-linear-gradient(
+                    0deg,
+                    rgba(0,0,0,0.04) 0px, rgba(0,0,0,0) 2px,
+                    rgba(255,255,255,0.01) 3px, rgba(0,0,0,0) 4px
+                );
+            }
+            .ember {
+                position: absolute; bottom: -10px; border-radius: 50%;
+                background: radial-gradient(circle, #aed6f1 0%, rgba(93,173,226,0.4) 60%, transparent 100%);
+                animation: emberFloat var(--dur) ease-in infinite var(--delay);
+                opacity: 0; box-shadow: 0 0 6px rgba(93,173,226,0.7);
+            }
+            .ember-container {
+                position: fixed; bottom: 0; left: 0;
+                width: 100%; height: 100%;
+                pointer-events: none; z-index: 0; overflow: hidden;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="ember-container" aria-hidden="true" id="ember-container"></div>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <nav role="navigation">
+            <ul>
+                <li class="dropdown">
+                    <a href="/index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/index.html#shadow-of-greywood">The Shadow of the Greywood</a></li>
+                        <li><a href="/index.html#realm-divided">A Realm Divided</a></li>
+                        <li><a href="/index.html#adaptive-corruption">Adaptive Corruption</a></li>
+                        <li><a href="/index.html#eight-realms">The Eight Realms</a></li>
+                        <li><a href="/index.html#guardians">Guardians of the Eight Realms</a></li>
+                        <li><a href="/index.html#team">Team Behind This Project</a></li>
+                    </ul>
+                </li>
+                <li><a href="Earth.html">The Stoneblood Covenant</a></li>
+                <li><a href="Time.html">The Continuum Ascendancy</a></li>
+                <li><a href="Star.html">The Astryx Constellum</a></li>
+                <li><a href="Ocean.html">Tidemarch Sovereignty</a></li>
+                <li><a href="Moon.html">Veil of the Crescent Oath</a></li>
+                <li><a href="Sky.html" class="active">Tempest Aerie</a></li>
+                <li><a href="Sun.html">Solar Ascendancy</a></li>
+                <li><a href="Dark.html">Shadowed Abyss</a></li>
+            </ul>
+        </nav>
+        <main id="main-content" class="page-shell">
+            <header class="hero-card">
+                <p class="eyebrow">Chronicles of the Eight Realms</p>
+                <h1>⛈ Tempest Aerie ⛈</h1>
+                <p class="theme-badge">Theme: Adaptation</p>
+                <p class="lead">The realm of boundless skies and tempestuous winds. Here, freedom is not merely valued—it is sacred. Those who dwell in the Tempest Aerie rise above all constraints, bending the very storms to their will.</p>
+            </header>
+
+            <div class="banner-container">
+                <img class="banner-img" src="/cropped_primals/primal_6.png" alt="Tempest Aerie Banner" />
+            </div>
+
+            <h2>Overview</h2>
+            <p>The Sky Primal symbolizes freedom, flexibility, and creative courage. Its people do not merely endure uncertainty; they turn it into momentum, using change as a source of strength rather than a reason to surrender.</p>
+            <p>In this realm, perspective matters as much as power, and foresight often comes from movement rather than stillness.</p>
+
+            <h2>Identity &amp; Culture</h2>
+            <div class="faction-block">
+                <p>Sky warriors, mages, and guardians devoted to Vayreen protect the open skies from corruption and domination. Their culture values freedom, adaptability, and a fierce independence that cannot be easily broken.</p>
+            </div>
+            <blockquote class="quote-card">
+                <p>"Thinking from inside the problem rather than above it."</p>
+            </blockquote>
+
+            <hr class="section-divider" />
+
+            <h2>Leadership &amp; Lore</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Sovereign</p>
+                    <h2>Vayreen</h2>
+                    <p class="subtitle">King of Aetherion</p>
+                    <p>Wields the winds and guides the aerial realm through upheaval and storm.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Aerolith</h2>
+                    <p class="subtitle">Stormbinder</p>
+                    <p>Aerolith is a Stormbinder — a living spire of thunderstone and cloudbone. It summons gust and lightning to shield allies and shatter approaching corruption, nesting atop the highest aeries as a vigilant sentinel. Bold and unyielding, Aerolith commands the Tempest Aerie's storms.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Defenders</p>
+                    <h2>Skywing Elves</h2>
+                    <p class="subtitle">Stormwardens</p>
+                    <p>Ride the currents of the sky and protect the realm from aerial corruption.</p>
+                </div>
+            </section>
+
+            <hr class="section-divider" />
+
+            <h2>Primal Magic &amp; Spells</h2>
+            <ul class="spell-list">
+                <li><strong>Stormstep</strong> – Propels the caster through the air with a burst of wind and momentum.</li>
+                <li><strong>Thunderclap</strong> – Strikes a wide area with a disruptive burst of lightning.</li>
+                <li><strong>Gale Barrier</strong> – Creates a moving shield of wind that deflects incoming projectiles.</li>
+            </ul>
+        </main>
+
+        <footer role="contentinfo" class="page-footer">
+            Zhaerydrax Vaelithryn &nbsp;·&nbsp; Chronicles of the Eight Realms
+        </footer>
+        <script>
+            (function() {
+                const container = document.getElementById('ember-container');
+                if (!container) return;
+                for (let i = 0; i < 14; i++) {
+                    const e = document.createElement('div');
+                    e.className = 'ember';
+                    e.style.cssText = `left:${Math.random()*100}%;--dur:${(4+Math.random()*6).toFixed(1)}s;--delay:${(Math.random()*8).toFixed(1)}s;width:${(2+Math.random()*3).toFixed(1)}px;height:${(2+Math.random()*3).toFixed(1)}px;`;
+                    container.appendChild(e);
+                }
+            })();
+        </script>
+    </body>
+</html>

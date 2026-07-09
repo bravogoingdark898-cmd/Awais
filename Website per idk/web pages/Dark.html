@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Explore the Dark Primal realm, home of the Shadowed Abyss. A land of abyssal secrets, shadow magic, and darkbound guardians representing the sight of the void." />
+        <title>Shadowed Abyss — Chronicles of the Eight Realms</title>
+        <link rel="stylesheet" href="/theme.css">
+        <style>
+            :root {
+                --primary-color: #c0392b;
+                --primary-hover: #f1948a;
+                --primary-glow: rgba(192, 57, 43, 0.4);
+                --primary-dim: rgba(192, 57, 43, 0.15);
+                --bg-gradient: linear-gradient(145deg, #120404 0%, #240808 50%, #0a0202 100%);
+                --nav-bg: linear-gradient(135deg, #120404 0%, #300a0a 48%, #0a0202 100%);
+                --nav-border: rgba(192, 57, 43, 0.25);
+                --hero-bg: linear-gradient(145deg, rgba(36, 8, 8, 0.97), rgba(10, 2, 2, 0.97));
+                --hero-border: rgba(192, 57, 43, 0.3);
+                --accent-glow: rgba(192, 57, 43, 0.18);
+                --text-primary: #fdf2f2;
+                --text-muted: #d9b8b8;
+                --card-glow-1: rgba(192, 57, 43, 0.45);
+                --card-glow-2: rgba(192, 57, 43, 0.2);
+                --overlay-bg: linear-gradient(to top, rgba(18, 4, 4, 0.97) 0%, rgba(18, 4, 4, 0.65) 70%, transparent 100%);
+                --link-color: #f1948a;
+                --section-divider: rgba(192, 57, 43, 0.2);
+                --lore-card-bg: rgba(192, 57, 43, 0.04);
+                --spell-accent: #c0392b;
+                --stone-texture: repeating-linear-gradient(
+                    0deg,
+                    rgba(0,0,0,0.05) 0px, rgba(0,0,0,0) 2px,
+                    rgba(255,255,255,0.005) 3px, rgba(0,0,0,0) 4px
+                );
+            }
+            .ember {
+                position: absolute;
+                bottom: -10px;
+                border-radius: 50%;
+                background: radial-gradient(circle, #f1948a 0%, rgba(192,57,43,0.5) 60%, transparent 100%);
+                animation: emberFloat var(--dur) ease-in infinite var(--delay);
+                opacity: 0;
+                box-shadow: 0 0 6px rgba(192, 57, 43, 0.8);
+            }
+            .ember-container {
+                position: fixed; bottom: 0; left: 0;
+                width: 100%; height: 100%;
+                pointer-events: none; z-index: 0; overflow: hidden;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="ember-container" aria-hidden="true" id="ember-container"></div>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <!-- Navigation Bar -->
+        <nav role="navigation">
+            <ul>
+                <li class="dropdown">
+                    <a href="/index.html">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/index.html#shadow-of-greywood">The Shadow of the Greywood</a></li>
+                        <li><a href="/index.html#realm-divided">A Realm Divided</a></li>
+                        <li><a href="/index.html#adaptive-corruption">Adaptive Corruption</a></li>
+                        <li><a href="/index.html#eight-realms">The Eight Realms</a></li>
+                        <li><a href="/index.html#guardians">Guardians of the Eight Realms</a></li>
+                        <li><a href="/index.html#team">Team Behind This Project</a></li>
+                    </ul>
+                </li>
+                <li><a href="Earth.html">The Stoneblood Covenant</a></li>
+                <li><a href="Time.html">The Continuum Ascendancy</a></li>
+                <li><a href="Star.html">The Astryx Constellum</a></li>
+                <li><a href="Ocean.html">Tidemarch Sovereignty</a></li>
+                <li><a href="Moon.html">Veil of the Crescent Oath</a></li>
+                <li><a href="Sky.html">Tempest Aerie</a></li>
+                <li><a href="Sun.html">Solar Ascendancy</a></li>
+                <li><a href="Dark.html" class="active">Shadowed Abyss</a></li>
+            </ul>
+        </nav>
+        <main id="main-content" class="page-shell">
+            <header class="hero-card">
+                <p class="eyebrow">Chronicles of the Eight Realms</p>
+                <h1>✧ Shadowed Abyss ✧</h1>
+                <p class="theme-badge">Theme: Clear Sight of the Void</p>
+                <p class="lead">The realm of concealed truths and shadow-wrought wisdom. Deep within the Shadowed Abyss, darkness is neither feared nor shunned—it is embraced as the greatest teacher, for only through shadow can one perceive the light.</p>
+            </header>
+
+            <div class="banner-container">
+                <img class="banner-img" src="/cropped_primals/primal_8.png" alt="Shadowed Abyss Banner" />
+            </div>
+
+            <h2>Overview</h2>
+            <p>The Dark Primal is perhaps the most misunderstood of the Eight. It does not represent evil; it represents understanding darkness without surrendering to it. Its followers study absence, shadow, and discomfort in order to perceive reality with brutal honesty.</p>
+            <p>In this realm, clarity often arrives through the most unsettling truths.</p>
+
+            <h2>Identity &amp; Culture</h2>
+            <div class="faction-block">
+                <p>Secretive shadow mages, assassins, and guardians devoted to Noctyra navigate the abyss with purpose and precision. Their culture is defined by discipline, observation, and the refusal to misname what is frightening.</p>
+            </div>
+            <blockquote class="quote-card">
+                <p>"Naming the evil for what it truly is without flinching."</p>
+            </blockquote>
+
+            <hr class="section-divider" />
+
+            <h2>Leadership &amp; Lore</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Sovereign</p>
+                    <h2>Noctyra</h2>
+                    <p class="subtitle">Queen of Vespera</p>
+                    <p>Rules the abyss with unmatched discipline and guards the deepest secrets of the void.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Umbraxis</h2>
+                    <p class="subtitle">Void Warden</p>
+                    <p>Umbraxis is a Void Warden — an entity of condensed shadow that absorbs invasive corruption and exposes hidden truths. It patrols the thresholds between world and void to keep balance intact. Reserved and exacting, Umbraxis preserves the Shadowed Abyss's order.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Defenders</p>
+                    <h2>Darkbound Elves</h2>
+                    <p class="subtitle">Keepers of the Veil</p>
+                    <p>Protect the realm's hidden passages and defend the borders between light and absence.</p>
+                </div>
+            </section>
+
+            <hr class="section-divider" />
+
+            <h2>Primal Magic &amp; Spells</h2>
+            <ul class="spell-list">
+                <li><strong>Voidstep</strong> – Shifts the caster through shadowed space, allowing rapid repositioning.</li>
+                <li><strong>Shadow Lattice</strong> – Creates a trap of dark energy that slows and weakens enemies.</li>
+                <li><strong>Umbral Veil</strong> – Cloaks allies in darkness, reducing visibility and incoming attacks.</li>
+            </ul>
+        </main>
+
+        <footer role="contentinfo" class="page-footer">
+            Zhaerydrax Vaelithryn &nbsp;·&nbsp; Chronicles of the Eight Realms
+        </footer>
+        <script>
+            (function() {
+                const container = document.getElementById('ember-container');
+                if (!container) return;
+                for (let i = 0; i < 14; i++) {
+                    const e = document.createElement('div');
+                    e.className = 'ember';
+                    e.style.cssText = `left:${Math.random()*100}%;--dur:${(6+Math.random()*8).toFixed(1)}s;--delay:${(Math.random()*10).toFixed(1)}s;width:${(2+Math.random()*3).toFixed(1)}px;height:${(2+Math.random()*3).toFixed(1)}px;`;
+                    container.appendChild(e);
+                }
+            })();
+        </script>
+    </body>
+</html>

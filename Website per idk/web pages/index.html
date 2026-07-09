@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Zhaerydrax Vaelithryn — Chronicles of the Eight Realms. A story-driven modpack featuring ancient magic, dragons, guardians, and a true journey across eight primal realms." />
+        <title>Zhaerydrax Vaelithryn — Chronicles of the Eight Realms</title>
+        <link rel="stylesheet" href="/theme.css">
+        <style>
+            :root {
+                --primary-color: #e8c36d;
+                --primary-hover: #ffd98a;
+                --primary-glow: rgba(232, 195, 109, 0.4);
+                --primary-dim: rgba(232, 195, 109, 0.15);
+                --bg-gradient: linear-gradient(145deg, #0e0b14 0%, #1a1122 50%, #0b0f1a 100%);
+                --nav-bg: linear-gradient(135deg, #0f0a14 0%, #26172e 48%, #0d1420 100%);
+                --nav-border: rgba(232, 195, 109, 0.25);
+                --hero-bg: linear-gradient(145deg, rgba(22,17,32,0.97), rgba(10,14,24,0.97));
+                --hero-border: rgba(232, 195, 109, 0.3);
+                --accent-glow: rgba(232, 195, 109, 0.18);
+                --text-primary: #fff8eb;
+                --text-muted: #ddd0bb;
+                --card-glow-1: rgba(232, 195, 109, 0.45);
+                --card-glow-2: rgba(232, 195, 109, 0.2);
+                --overlay-bg: linear-gradient(to top, rgba(20, 15, 30, 0.97) 0%, rgba(20, 15, 30, 0.65) 70%, transparent 100%);
+                --link-color: #ffd985;
+                --section-divider: rgba(232, 195, 109, 0.2);
+                --lore-card-bg: rgba(200, 160, 80, 0.04);
+                --spell-accent: #e8c36d;
+                --stone-texture: repeating-linear-gradient(
+                    0deg,
+                    rgba(0,0,0,0.04) 0px, rgba(0,0,0,0) 2px,
+                    rgba(255,255,255,0.01) 3px, rgba(0,0,0,0) 4px
+                );
+            }
+
+            /* Floating ember particles */
+            .ember-container {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: 0;
+                overflow: hidden;
+            }
+
+            .ember {
+                position: absolute;
+                bottom: -10px;
+                width: 4px;
+                height: 4px;
+                border-radius: 50%;
+                background: radial-gradient(circle, #ffd98a 0%, rgba(255,150,40,0.5) 60%, transparent 100%);
+                animation: emberFloat var(--dur) ease-in infinite var(--delay);
+                opacity: 0;
+                box-shadow: 0 0 6px rgba(255, 180, 60, 0.8);
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Floating ember particles -->
+        <div class="ember-container" aria-hidden="true" id="ember-container"></div>
+
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <!-- Navigation Bar -->
+        <nav role="navigation">
+            <ul>
+                <li class="dropdown">
+                    <a href="/index.html" class="active">Home</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/index.html#shadow-of-greywood">The Shadow of the Greywood</a></li>
+                        <li><a href="/index.html#realm-divided">A Realm Divided</a></li>
+                        <li><a href="/index.html#adaptive-corruption">Adaptive Corruption</a></li>
+                        <li><a href="/index.html#eight-realms">The Eight Realms</a></li>
+                        <li><a href="/index.html#guardians">Guardians of the Eight Realms</a></li>
+                        <li><a href="/index.html#team">Team Behind This Project</a></li>
+                    </ul>
+                </li>
+                <li><a href="/Earth.html">The Stoneblood Covenant</a></li>
+                <li><a href="/Time.html">The Continuum Ascendancy</a></li>
+                <li><a href="/Star.html">The Astryx Constellum</a></li>
+                <li><a href="/Ocean.html">Tidemarch Sovereignty</a></li>
+                <li><a href="/Moon.html">Veil of the Crescent Oath</a></li>
+                <li><a href="/Sky.html">Tempest Aerie</a></li>
+                <li><a href="/Sun.html">Solar Ascendancy</a></li>
+                <li><a href="/Dark.html">Shadowed Abyss</a></li>
+            </ul>
+        </nav>
+
+        <main id="main-content" class="page-shell">
+            <header class="hero-card">
+                <p class="eyebrow">Chronicles of the Eight Realms</p>
+                <h1>⚔ Zhaerydrax Vaelithryn ⚔</h1>
+                <p class="lead">An ancient world steeped in primal magic, ruled by eight guardians and threatened by an ancient corruption. This epic odyssey transforms the realm into a living chronicle of legend, where each kingdom guards its own magic and every choice echoes through the ages.</p>
+            </header>
+
+            <div class="main-banner-shell">
+                <img class="main-banner-img" src="/logos/Zhaerydrax Vaelithryn – Chronicles of the Eight Realms.png" alt="Zhaerydrax Vaelithryn banner" />
+            </div>
+
+            <!-- Main story -->
+            <h2 id="shadow-of-greywood">The Shadow of the Greywood</h2>
+            <p>He went in with twelve men. He came back alone. Something came back with him.</p>
+            <p><strong>Jake Ravenclaw</strong>, Captain of a scout division with no recorded origin, returns from a mission in the Greywood as the only survivor — carrying no wound, no explanation, and the growing certainty that the silence that took his men is now spreading across the Eight Kingdoms. When an ancient prophecy names him the one bridge between all eight primals, Jake must travel the Axis of Worlds — an eternal tree whose roots connect every realm — earning each magic through ordeal, racing a Corruption that has been studying him since the moment he stepped into the dark. The enemy does not send monsters. It sends you, emptied, back at yourself.</p>
+
+            <h2 id="realm-divided">A Realm Divided</h2>
+            <p>Each realm is a kingdom with its own culture, magic, and guardian. Each kingdom is being consumed by a spreading corruption, and each guardian is the last hope to save it. As Jake journeys through the realms, he must earn the trust of the guardians, master their magic, and confront the growing darkness that threatens to consume everything.</p>
+            <p>You play as <strong><em>Jake Ravenclaw</em></strong> in this epic tale of magic and adventure. Inspired by the rich exploration of <em>Skyrim</em> and the magical synergy of <em>The Dragon Prince</em>, this project blends deep questlines, environmental storytelling, and tactical combat.</p>
+
+            <h2 id="adaptive-corruption">Adaptive Corruption</h2>
+            <p>When one kingdom is cleansed, the <strong>Guardians</strong> will teach you magic respective to their source, and allied blacksmiths and alchemists will join your cause to aid you in your adventure.</p>
+            <p>But beware: the corruption itself is adaptive. It tracks the player's inputs and adapts accordingly. Each death teaches it more; each victory makes it angrier. A unique <strong>Champion</strong> — a boss built from the player's own data — will eventually rise to challenge you.</p>
+
+            <!-- The Eight Realms -->
+            <h2 id="eight-realms">The Eight Realms</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of Stone</p>
+                    <h2><a href="Earth.html">Earth</a></h2>
+                    <p class="subtitle">The Stoneblood Covenant</p>
+                    <p>Ruled by Thalindrax, King of Thaldrum. Guarded by ancient Earthblood Elves whose resolve is as unbreakable as the mountains they call home.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of Time</p>
+                    <h2><a href="Time.html">Time</a></h2>
+                    <p class="subtitle">The Continuum Ascendency</p>
+                    <p>Ruled by Chronovain, Master of the Temporal Kingdom Eonveil. The Timeweaver Elves bend fate and history itself to protect their sacred realm.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of Stars</p>
+                    <h2><a href="Star.html">Star</a></h2>
+                    <p class="subtitle">The Astryx Constellum</p>
+                    <p>Ruled by Serapharion, King of Celestial Astralis. The Startouch Elves weave light from distant constellations into weapons and prophecy.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of the Deep</p>
+                    <h2><a href="Ocean.html">Ocean</a></h2>
+                    <p class="subtitle">The Tidemarch Sovereignty</p>
+                    <p>Ruled by Domina Profundis, Queen of Thalassor. The Oceancrest Elves command the tides and guard the secrets buried beneath the waves.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of the Night</p>
+                    <h2><a href="Moon.html">Moon</a></h2>
+                    <p class="subtitle">The Veil of the Crescent Oath</p>
+                    <p>Ruled by Luna Tenebris, Queen of Lunareth. The Moonshadow Elves operate from darkness, masters of illusion and the secrets of the silver night.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of Storms</p>
+                    <h2><a href="Sky.html">Sky</a></h2>
+                    <p class="subtitle">The Tempest Aerie</p>
+                    <p>Ruled by Vayreen, King of Aetherion. The Skywing Elves soar above all others, carrying prophecy on the wind and lightning in their blades.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of Light</p>
+                    <h2><a href="Sun.html">Sun</a></h2>
+                    <p class="subtitle">The Solar Ascendancy</p>
+                    <p>Ruled by Solarius, King of the Dawnfire Dominion. The Sunfire Elves forge weapons from pure light and carry the warmth of dawn into battle.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Primal of Shadows</p>
+                    <h2><a href="Dark.html">Dark</a></h2>
+                    <p class="subtitle">The Shadowed Abyss</p>
+                    <p>Ruled by Noctyra, Queen of Vespera. The Darkbound Elves dwell in the space between light and void, wielding the unseen as their greatest weapon.</p>
+                </div>
+            </section>
+
+            <h2 id="guardians">Guardians of the Eight Realms</h2>
+            <section class="lore-grid">
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Thornmul</h2>
+                    <p class="subtitle">Nexus Guardian</p>
+                    <p>Thornmul anchors converging ley-lines, mends fractures in the earth, and ensnares spreading corruption with slow, immovable force.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Aeonwyrm</h2>
+                    <p class="subtitle">Chronal Nexus</p>
+                    <p>Aeonwyrm stabilizes local timelines, repairs temporal rifts, and snuffs paradox before it blooms.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Stellaryn</h2>
+                    <p class="subtitle">Cosmic Warden</p>
+                    <p>Stellaryn weaves protective constellations and shields the Astryx Constellum from astral corruption.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Maeloria</h2>
+                    <p class="subtitle">Tidewarden</p>
+                    <p>Maeloria's tidal pulses cleanse corruption and reshape coastal ley-lines to steady the seas.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Nyxthorn</h2>
+                    <p class="subtitle">Lunar Sentinel</p>
+                    <p>Nyxthorn reflects illusion, protects nocturnal paths, and maintains the veil between worlds.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Aerolith</h2>
+                    <p class="subtitle">Stormbinder</p>
+                    <p>Aerolith summons gust and lightning to shield allies and shatter incoming corruption.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Solcaris</h2>
+                    <p class="subtitle">Dawnkeeper</p>
+                    <p>Solcaris channels dawnfire to purge corruption, heal broken ground, and rally defenders.</p>
+                </div>
+                <div class="lore-card">
+                    <p class="eyebrow">Guardian</p>
+                    <h2>Umbraxis</h2>
+                    <p class="subtitle">Void Warden</p>
+                    <p>Umbraxis absorbs invasive corruption and exposes hidden truths to preserve the balance of the abyss.</p>
+                </div>
+            </section>
+
+            <!-- Team Behind project -->
+            <h2 id="team">Team Behind This Project</h2>
+            <ul>
+                <li><strong>Muhammad Awais</strong> — Lead Programmer, Story Writer, Team Leader, Artist, Modeler</li>
+                <!-- <li><strong>Muhammad Mustafa</strong> — Sound Artist, Musician</li> -->
+            </ul>
+
+            <!--Download Link-->
+            <div class="cta-container">
+                <a href="/download.html" class="cta-button" id="download-btn">
+                    <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+                    Download Latest Version
+                </a>
+            </div>
+        </main>
+
+        <footer role="contentinfo" class="page-footer">
+            Zhaerydrax Vaelithryn &nbsp;·&nbsp; Chronicles of the Eight Realms
+        </footer>
+
+        <script>
+            // Generate floating ember particles
+            (function() {
+                const container = document.getElementById('ember-container');
+                if (!container) return;
+                const count = 18;
+                for (let i = 0; i < count; i++) {
+                    const ember = document.createElement('div');
+                    ember.className = 'ember';
+                    const left = Math.random() * 100;
+                    const dur  = (6 + Math.random() * 8).toFixed(1) + 's';
+                    const delay = (Math.random() * 10).toFixed(1) + 's';
+                    const size = (2 + Math.random() * 4).toFixed(1) + 'px';
+                    ember.style.cssText = `
+                        left: ${left}%;
+                        --dur: ${dur};
+                        --delay: ${delay};
+                        width: ${size};
+                        height: ${size};
+                    `;
+                    container.appendChild(ember);
+                }
+            })();
+        </script>
+    </body>
+</html>
